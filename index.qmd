@@ -1,7 +1,7 @@
 ---
-title: "Quarto Academic, PhD"
-description-meta: "Quarto Academic Website Template adapted by Dr. Gang He"
-image: "files/images/placeholder4.JPG"
+title: "Suzy Park [박수지]{.ko}"
+description-meta: "Suzy Park Academic website"
+image: "files/images/profile.jpg"
 page-navigation: false
 toc: false
 #sidebar: false
@@ -66,27 +66,13 @@ listing:   # Comment the listing section and delete corresponding lines in the i
 ---
 
 :::{#hero-heading}
+I'm a first-year PhD student in [Language Science](https://www.langsci.uci.edu) at the University of California, Irvine, mainly working with [Greg Scontras](https://sites.socsci.uci.edu/~gscontra/) and [Xin Xie](https://sites.uci.edu/sclab/people/). 
 
-I'm a [Quarto Academeic Website Template](https://github.com/drganghe/quarto-academic-website-template) adapted by [Dr. Gang He](http://drganghe.github.io).
+I'm fascinated by the cognitive mechanisms that make successful communication possible despite the pervasive uncertainty and ambiguity in interpretation. I view language comprehension as a complex inferential process in which we integrate various sources of information to select the most likely meaning of an utterance. 
 
-I'm a template that you can fork to build your own website with easy adaptation and deployment.
+Using experimental and computational approaches, I'm interested in uncovering (1) how we overcome speaker-level variability and accurately perceive linguistic input, (2) how non-linguistic and contextual factors affect language processing, and (3) how reasoning about speakers' intentions gives rise to pragmatic interpretations beyond literal meaning. Ultimately, I hope to extend this line of inquiry to understand how effective conversation unfolds across different modalities, contexts, and interlocutors.
 
-I can automatically generate a neat publication list from an Excel file and enabling categories and filters.
-
-Check [Quarto Academic Website Examples and Tips](https://drganghe.github.io/quarto-academic-site-examples.html) and [README.md](https://github.com/drganghe/quarto-academic-website-template/blob/main/README.md) for more detailed instructions.
-
-## Experience
-
-- Researcher, Univerisity
-- Consultant, Company
-- Intern, Institute
-
-## Education
-
-- PhD, Univerisity
-- Master, Univerisity
-- Bachelor, Univerisity
-
+Before coming to UC Irvine, I received my MA in English Linguistics and BA in English Language and Literature at Yonsei University. 
 :::
 
 

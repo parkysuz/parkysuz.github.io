@@ -1,0 +1,22 @@
+/*-- scss:defaults --*/
+@import url('https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;1,400&display=swap');
+
+$font-family-sans-serif: "Spectral", Georgia, serif;
+$headings-font-family: "Spectral", Georgia, serif;
+$headings-font-weight: 500;
+
+$body-bg: #DDE0D6;
+$body-color: #2A2A24;
+$primary: #6B3A4A;
+$secondary: #4D4F45;
+$link-color: #6B3A4A;
+
+$navbar-bg: #DDE0D6;
+$navbar-fg: #2A2A24;
+$navbar-hl: #6B3A4A;
+$footer-bg: #DDE0D6;
+$footer-fg: #4D4F45;
+
+/*-- scss:rules --*/
+.navbar { border-bottom: 1px solid #C9A866; font-variant: small-caps; letter-spacing: 0.04em; }
+h2 { border-bottom-color: #C9A866; }

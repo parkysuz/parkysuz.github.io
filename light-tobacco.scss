@@ -1,0 +1,24 @@
+/*-- scss:defaults --*/
+@import url('https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;1,400&display=swap');
+@import url('https://cdn.jsdelivr.net/gh/moonspam/NanumSquare@2.0/nanumsquare.css');
+
+$font-family-sans-serif: "Spectral", "Noto Serif KR", Georgia, serif;
+$headings-font-family: "Spectral", "Noto Serif KR", Georgia, serif;
+$headings-font-weight: 500;
+
+$body-bg: #EFEAE4;
+$body-color: #2A2230;
+$primary: #7A4E2D;
+$secondary: #5E5560;
+$link-color: #7A4E2D;
+
+$navbar-bg: #5A4632;
+$navbar-fg: #EFEAE4;
+$navbar-hl: #D6CBDC;
+$footer-bg: #EFEAE4;
+$footer-fg: #5E5560;
+
+/*-- scss:rules --*/
+a { text-decoration-color: #9C8AA5; text-decoration-thickness: 2px; }
+h2 { border-bottom-color: #9C8AA5; }
+.ko { font-family: "NanumSquare", sans-serif; font-weight: 700; font-size: 0.62em; color: #7D7082; margin-left: 0.25em; letter-spacing: 0.02em; vertical-align: 0.15em; }

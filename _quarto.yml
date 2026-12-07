@@ -5,12 +5,12 @@ project:
   #  - python xlsx_to_yml.py  # Automatically generate publications.yml from publications.xlsx
     
 # Meta
-description-meta: "Quarto Academic Website Template adapted by Dr. Gang He"
-author-meta: "Dr. Gang He"
+description-meta: "Suzy Park Academic website"
+author-meta: "Suzy Park"
 
 website:
-  title: "Quarto Academic"
-  image: "https://quarto.org/quarto.png"
+  title: "Suzy Park"
+  image: "files/images/profile.jpg"
   description: "Quarto Academic Website Template adapted by Dr. Gang He"
  
   navbar:
@@ -101,7 +101,9 @@ bibliography: references.bib  # Add references.bib to the root folder to enable 
 
 format:
   html:
-    theme: cosmo
+    theme:
+      light: [cosmo, light-tobacco.scss]
+      dark: [darkly, dark-espresso.scss]
     css: styles.css
     toc: true
     footnotes-hover: true
