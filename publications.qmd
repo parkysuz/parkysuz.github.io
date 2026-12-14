@@ -1,34 +1,31 @@
 ---
-title: "Publications"
-description-meta: "Information, pdfs, and social metrics of papers"
-#page-layout: full
-#back-to-top-navigation: true
-title-block-banner: false
-css: custom.css
+title: "Publications and Presentations"
+toc: false
 ---
 
+## Publications
 
-<!--Include academic icons or buttons-->
-{{< include /files/includes/_academic.qmd >}}
+::: {.pub-list}
+- Park, S. (2026). “What drives modal choice? Characterizing Korean learners’ selection of English possibility modals through multifactorial analysis.” *The Journal of Linguistic Science*, *117*, 173-202.
+- Park, S. (2025). “Contrastive Pitch Accent & Pragmatic Inference in L2 Referent Selection.” *Language & Linguistics*, *110*, 137-169.
+- Park, S. (2025). “Investigating Modal Variation in L1 and L2 English: A Usage-based Multifactorial Approach.” *Lingua Humanitatis*, *27*(1), 79-107.
+- Park, S. (2025). “Negated Adjectival Predicate as a Stance Marker: A Relevance Theory Perspective.” *Studies in Linguistics*, *74*, 157-180.
+- Park, S. (2023). “Effects of External Contextual Factors in Institutional Discourse.” *Language and Information Society*, *48*, 59-91.
+:::
 
-Notes: \* corresponding author; <sup>GS</sup> graduate student advisee; <sup>VS</sup> visiting scholar; ![](https://drganghe.github.io/files/images/highly-cited-paper-badge.png "ESI Highly Cited Paper"){width=20 fig-alt="Highly cited paper"} ESI [Highly Cited Paper](https://webofscience.help.clarivate.com/en-us/Content/esi-highly-cited-papers.html) (top 1%); ![](https://drganghe.github.io/files/images/hot-paper-badge.png "ESI Hot Paper"){width=20 fig-alt="Hot paper"} ESI [Hot Paper](https://webofscience.help.clarivate.com/en-us/Content/esi-hot-papers.html) (top 0.1%) 
+## Presentations
+### Oral Presentations
+::: {.pub-list}
+- Park, S. (2025). *The Role of the Contrastive Pitch Accent in L2 Speakers’ Interpretation of Pragmatic Alternatives*. The 50th Anniversary International Conference, Linguistic Society of Korea. Seoul, Korea.
+- Park, S. (2025). *Using Prosodic Cues for Inference in the L2: Evidence from a Picture Selection Task*. 2025 Joint Conference, Korean Society of Speech Sciences (KSSS), Phonology–Morphology Circle of Korea, and English Linguistics Society of Korea (ELSOK). Seoul, Korea.
+- Park, S. (2025). *Belonging through Language: The Role of Multilingualism in Shaping Third Culture Kids’ Identity*. American Association of Applied Linguistics (AAAL) 2025. Denver, CO, United States.
+- Park, S. (2024). *Intentional Ambiguity, Affective Stance, and Disagreement: An Analysis of Negated Graded Adjectives as Pragmatic Markers*. The 6th International Conference, American Pragmatics Association. St. Petersburg, FL, U.S. [Online]. 
+- Park, S. (2024). *An Analysis of the Use of ‘Mwe’ (“What”) as a Stance Marker in Spoken Interactions*. 2024 Joint Summer Conference, Korean Association for the Study of English Language & Phonology–Morphology Circle of Korea. Seoul, Korea.
+- Park, S. (2022). *Looks Like We’ve Got a Problem: A Corpus-based Analysis of Discourse Markers*. 2023 Conference, Undergraduate Linguistics Association of Britain (ULAB). Edinburgh, Scotland.
+- Park, S. (2021). *A Classification of Korean Speculative Constructions in User-Generated Texts*. International Circle of Korean Linguistics [Online].
+:::
 
-Total citations as of January 2025:
-
-- [Web of Science](https://www.webofscience.com): 100,000 (h-index = 100)   
-- [Google Scholar](https://scholar.google.com/citations?user=qc6CJjYAAAAJ&hl=en): 179,000 (h-index = 127, i10-index = 377) 
-
-## Selected Work
-
-Einstein, A., Podolsky, B., & Rosen, N. (1935). [Can quantum-mechanical description of physical reality be considered complete?](posts/paper-title/index.qmd). *Physical review*, 47(10), 777. \[[pdf](https://scholar.google.com/)\] \[[code and data](https://doi.org)\] ![](https://drganghe.github.io/files/images/highly-cited-paper-badge.png "ESI Highly Cited Paper"){width=20 fig-alt="Highly cited paper"} ![](https://drganghe.github.io/files/images/hot-paper-badge.png "ESI Hot Paper"){width=20 fig-alt="Hot paper"} <span class="__dimensions_badge_embed__" data-doi="10.1103/PhysRev.47.777" data-style="large_rectangle"></span> <div data-badge-popover="right" data-badge-type="1" data-doi="10.1103/PhysRev.47.777" data-hide-no-mentions="true" class="altmetric-embed"></div>     
-
-
-<center><hr style="width:50%"></center>
-
-Einstein, A. (1965). Concerning an heuristic point of view toward the emission and transformation of light. *American Journal of Physics*, 33(5), 367. [[pdf](https://icg.isy.liu.se/en/phd-courses/quantum_foundations/references/Einstein1905b.pdf)] <span class="__dimensions_badge_embed__" data-doi="10.1038/s41560-023-01304-w" data-style="large_rectangle"></span> <div data-badge-popover="right" data-badge-type="1" data-doi="10.1038/s41560-023-01304-w" data-hide-no-mentions="true" class="altmetric-embed"></div>
-
-
-
-<!--Include social share buttons-->
-
-{{< include /files/includes/_socialshare.qmd >}}
+### Poster Presentations
+::: {.pub-list}
+- Park, S. (2025). *Contrastive Prosody & Pragmatic Meaning: Evidence from Korean L2 Speakers of English*. 2025 Conference, Architecture and Mechanisms for Language Processing (AMLaP). Prague, Czech Republic.
+:::

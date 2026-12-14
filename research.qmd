@@ -1,0 +1,20 @@
+---
+title: "Research Projects"
+---
+
+## Current Projects
+
+### Signaling and Interpreting Speaker Intent
+
+One of the key challenges in language comprehension is accurately recovering the speaker's intended message, given that the same linguistic form can take on different meanings depending on prosody, speaker identity, or situational context. One example I am currently investigating involves modal interrogatives such as “Can you pass the salt?”, which can be interpreted as either a question about ability or an indirect request. What makes certain interpretations more readily available than others? How do speakers and listeners make use of different sources of information to convey and infer communicative intent?
+
+### Integrating Pragmatic Information in Language Comprehension
+
+Language comprehension is generally facilitated when incoming linguistic information is consistent with world knowledge, but this effect can be modulated by factors such as discourse context and expectations about the informativity of an utterance. I am interested in how comprehenders integrate these different sources of information and how their relative contributions vary across communicative contexts.
+
+
+## Past Projects
+
+### Prosody and Pragmatic Inference in L2 English
+
+My MA thesis examined Korean L2 speakers' knowledge at the prosody-pragmatics interface. Through two online experiments, I investigated how L1 and L2 speakers make use of English pitch accents and boundary tones to derive pragmatic inferences. The results showed that prosodic cues contribute differently to pragmatic inference in L1 and L2 speakers, with L2 speakers showing sensitivity to composite prosodic cues rather than pitch accents alone.

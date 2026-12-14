@@ -1,0 +1,38 @@
+---
+title: "About Me"
+---
+
+I was born and raised in South Korea, where I've spent most of my life. However, there are a few other places that have played an important role in fostering my love for language science.
+
+:::: {.columns}
+
+::: {.column width="58%"}
+A lot of my childhood summers were spent in Montreal, Canada. Spending time in a city where two languages coexist in everyday life made me curious about a variety of linguistic phenomena: code-switching, the importance of language policy, and the complex relationship between language, culture, and history. I still carry so many fond memories of the first place where I learned both English and French, and firmly believe that Montreal has the best bagels. 
+:::
+
+::: {.column width="4%"}
+:::
+
+::: {.column width="38%"}
+![Mount Royal, one of my favorite parks in Montreal ](files/images/mount_royal.jpeg)
+:::
+
+::::
+
+:::: {.columns}
+
+::: {.column width="38%"}
+![Celebrating the new year at Arthur's seat, Edinburgh](files/images/arthurs_seat.jpg)
+:::
+
+::: {.column width="4%"}
+:::
+
+::: {.column width="58%"}
+During my undergrad, I had the chance to study at the University of Edinburgh in Scotland for a year as part of an exchange program. Taking a wide range of linguistics courses helped me discover that I am most interested in psycholinguistics and cognitive science. I also picked up a few words in Scots and Scottish Gaelic, as well as a love for black tea with a splash of milk. 
+:::
+::::
+
+Now as a PhD student in Language Science, I'm living in Southern California, where I'm still marveling at the idea of having sunny weather almost all year round.
+
+Outside of research, I enjoy baking, trying out all kinds of crafts (making beaded jewelry is one of my all-time favorites!), watching French musicals, and creative writing. 

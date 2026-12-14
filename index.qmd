@@ -12,75 +12,68 @@ about:
   template: trestles
   image-width: 70%
   links:
-    - icon: sun
-      text: Lab
-      href: https://www.github.com
-      target: _blank
-    - icon: globe
-      text: Uprofile
-      href: https://baruch.cuny.edu
-      target: _blank
+    #- icon: sun
+      #text: Lab
+      #href: https://www.github.com
+     # target: _blank
+    #- icon: globe
+    #  text: Uprofile
+    #  href: https://baruch.cuny.edu
+    #  target: _blank
     - icon: envelope
       text: E-mail
-      href: mailto:email@gmail.com    
+      href: mailto:suzyp2@uci.edu
     - icon: linkedin
       text: LinkedIn
-      href: https://linkedin.com
+      href: https://www.linkedin.com/in/suzy-park-a55297248/
       target: _blank
-    - icon: youtube
-      text: YouTube
-      href: https://www.youtube.com     
-      target: _blank 
-    - text: "{{< ai orcid >}} ORCID"   # use academic icons, "" are needed, you also need to install the fontawesome extension
-      href: https://orcid.org
-      target: _blank
-    - text: "{{< ai clarivate >}} Web of Science"
-      href: https://www.webofscience.com  
-      target: _blank
-    - text: "{{< ai scopus >}} Scopus"
-      href: https://www.scopus.com
-      target: _blank
-    - text: "{{< ai google-scholar >}} Google Scholar"
-      href: https://scholar.google.com
-      target: _blank
+    #- text: "{{< ai orcid >}} ORCID"   # use academic icons, "" are needed, you also need to install the fontawesome extension
+     # href: https://orcid.org
+    #  target: _blank
+   # - text: "{{< ai clarivate >}} Web of Science"
+    #  href: https://www.webofscience.com  
+   #   target: _blank
+   # - text: "{{< ai scopus >}} Scopus"
+    #  href: https://www.scopus.com
+   #   target: _blank
+    #- text: "{{< ai google-scholar >}} Google Scholar"
+     # href: https://scholar.google.com
+     # target: _blank
 #    - text: "{{< ai researchgate >}} Research Gate"
 #      href: https://www.researchgate.net
 #      target: _blank
 
-listing:   # Comment the listing section and delete corresponding lines in the index.qmd file to remove the recent posts
-  - id: recent-posts
-    contents: 
-      - posts
-      - posts/post-links.yml
-    exclude:
-      title: ""
-    type: grid
-    max-items: 3
+#listing:   # Comment the listing section and delete corresponding lines in the index.qmd file to remove the recent posts
+ # - id: recent-posts
+  #  contents: 
+   #   - posts
+    #  - posts/post-links.yml
+   # exclude:
+  #    title: ""
+  #  type: grid
+  #  max-items: 3
 #    image-height: 150px
-    page-size: 3 #set same as max-times to remove the page number setting
-    fields: [image, date, title, subtitle]
-    max-description-length: 75
-    sort: 
-      - "date desc"
-      - "title asc"
+ #   page-size: 3 #set same as max-times to remove the page number setting
+ #   fields: [image, date, title, subtitle]
+   # max-description-length: 75
+ #   sort: 
+  #    - "date desc"
+   #   - "title asc"
 ---
 
 :::{#hero-heading}
 I'm a first-year PhD student in [Language Science](https://www.langsci.uci.edu) at the University of California, Irvine, mainly working with [Greg Scontras](https://sites.socsci.uci.edu/~gscontra/) and [Xin Xie](https://sites.uci.edu/sclab/people/). 
 
-I'm fascinated by the cognitive mechanisms that make successful communication possible despite the pervasive uncertainty and ambiguity in interpretation. I view language comprehension as a complex inferential process in which we integrate various sources of information to select the most likely meaning of an utterance. 
+I'm fascinated by the cognitive mechanisms that make successful communication possible despite the pervasive uncertainty and ambiguity in interpretation. I view language comprehension as an inferential process in which we integrate various sources of information to reach the most likely meaning of an utterance.
 
-Using experimental and computational approaches, I'm interested in uncovering (1) how we overcome speaker-level variability and accurately perceive linguistic input, (2) how non-linguistic and contextual factors affect language processing, and (3) how reasoning about speakers' intentions gives rise to pragmatic interpretations beyond literal meaning. Ultimately, I hope to extend this line of inquiry to understand how effective conversation unfolds across different modalities, contexts, and interlocutors.
+Using experimental and computational approaches, I'm interested in exploring (1) how we accommodate speaker-level variability in linguistic input, (2) how we weigh linguistic and contextual cues during comprehension, and (3) how reasoning about speakers' intentions gives rise to pragmatic interpretations beyond literal meaning. Ultimately, I hope to extend this line of inquiry to understand how effective conversation unfolds across different modalities, contexts, and interlocutors.
 
 Before coming to UC Irvine, I received my MA in English Linguistics and BA in English Language and Literature at Yonsei University. 
 :::
 
 
 <!-- Delete the following section and delete corresponding lines in the yaml part to remove the recent posts -->
-## Recent Posts
-Check out the latest &nbsp;[Papers](posts.qmd#category=paper)&nbsp;, &nbsp;[News](posts.qmd#category=news)&nbsp;, &nbsp;[Events](posts.qmd#category=event)&nbsp;, and &nbsp;[More »](/posts.qmd)
-
-:::{#recent-posts}
+## News
+::: {.news}
+- [Sep 2026]{.news-date} Started my PhD in Language Science at UC Irvine!
 :::
-
-<p align="right">[All Posts »](/posts.qmd)</p>

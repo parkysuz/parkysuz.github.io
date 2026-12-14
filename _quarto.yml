@@ -11,75 +11,66 @@ author-meta: "Suzy Park"
 website:
   title: "Suzy Park"
   image: "files/images/profile.jpg"
-  description: "Quarto Academic Website Template adapted by Dr. Gang He"
+  description: "Suzy Park Academic website"
  
   navbar:
-    background: light  # You can change the background color here
-
+    #background: light 
     left:   # You can comment out all navigation items here if you just like to keep the index page only
 #      - text: Home
 #        href: index.qmd
+        #menu:
+          #- text: News
+          #  href: posts.qmd#category=news
+         # - text: Events
+         #   href: posts.qmd#category=event      
+        #  - text: Contact
+         #   href: contact.qmd      
       - text: About
-        menu:
-          - text: News
-            href: posts.qmd#category=news
-          - text: Events
-            href: posts.qmd#category=event      
-          - text: Contact
-            href: contact.qmd             
+        href: about.qmd         
       - text: Research
         menu:
-          - text: Publications Listing  # Automatically generated from publications.xlsx
-            href: pub-listing.qmd
-          - text: Publications  # Manually curated list of publications
-            href: publications.qmd            
-          - text: Selected Papers
-            href: posts.qmd#category=paper
-          - text: Grants
-            href: projects.qmd                                
-      - text: Teaching # Comment the Teaching part out to remove the Teaching page
-        href: teaching.qmd
-      - text: Outreach
-        menu:        
-        - text: Presentations
-          href: posts.qmd#category=presentation                   
-      - text: Group   # Comment the Group part out to remove the Group page
-        href: people.qmd
+          - text: Research Projects
+            href: research.qmd
+          - text: Publications & Presentations
+            href: publications.qmd
+      - text: CV
+        href: cv.qmd
+    
+          
+          #- text: Publications Listing  # Automatically generated from publications.xlsx
+          #  href: pub-listing.qmd
+          #- text: Publications  # Manually curated list of publications
+          #  href: publications.qmd            
+         #- text: Selected Papers
+         #   href: posts.qmd#category=paper
+          #- text: Grants
+           # href: projects.qmd                                
+      #- text: Teaching # Comment the Teaching part out to remove the Teaching page
+        #href: teaching.qmd
+      #- text: Outreach
+        #menu:        
+        #- text: Presentations
+        #  href: posts.qmd#category=presentation                   
+      #- text: Group   # Comment the Group part out to remove the Group page
+        #href: people.qmd
 
     right: 
-      - text: CV
-        href: files/nsf-biosketch.pdf
       - icon: github
-        href: https://github.com/drganghe/quarto-academic-website-template
-        target: _blank
-      - text: "{{< fa brands bluesky >}}"
-        href: https://bsky.app
-        target: _blank      
-      - icon: rss
-        href: posts.xml
+        href: https://github.com/parkysuz
         target: _blank
   
   page-navigation: true
   
   page-footer: 
-    left: "[Your Name](http://www.github.com) &copy; <script>document.write(new Date().getFullYear())</script>" 
-    center: "Build on [Quarto Academic Website Template](https://github.com/drganghe/quarto-academic-website-template) adapted by [Dr. Gang He](http://drganghe.github.io)"
-    right:  
-      - icon: github
-        href: https://github.com/drganghe/quarto-academic-website-template
-        target: _blank
-      - text: "{{< fa brands bluesky >}}" 
-        href: https://bsky.app
-        target: _blank
-      - icon: rss
-        href: posts.xml
-        target: _blank  
+    left: "Suzy Park &copy; <script>document.write(new Date().getFullYear())</script>" 
+    center: "Powered by [Quarto Academic Website Template](https://github.com/drganghe/quarto-academic-website-template)"
+    
   
   search:
     location: navbar
     type: textbox
   
-  reader-mode: true
+  reader-mode: false
 
   draft-mode: unlinked
   
@@ -101,6 +92,7 @@ bibliography: references.bib  # Add references.bib to the root folder to enable 
 
 format:
   html:
+    respect-user-color-scheme: true
     theme:
       light: [cosmo, light-tobacco.scss]
       dark: [darkly, dark-espresso.scss]

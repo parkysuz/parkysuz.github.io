@@ -23,3 +23,9 @@ $footer-fg: #9DAE97;
 .navbar { border-bottom: 1px solid #5A4E44; }
 h2 { border-bottom-color: #5A4E44; }
 .ko { font-family: "NanumSquare", sans-serif; font-weight: 700; font-size: 0.62em; color: #8E9D88; margin-left: 0.25em; letter-spacing: 0.02em; vertical-align: 0.15em; }
+.news ul { list-style: none; padding-left: 0; }
+.news li { display: flex; gap: 1.2em; padding: 0.4em 0; border-bottom: 1px solid rgba($body-color, 0.12); }
+.news-date { flex: 0 0 5.5em; color: $secondary; font-size: 0.9em; padding-top: 0.1em; }
+.pub-list ul { list-style: none; padding-left: 0; }
+.pub-list li { padding-left: 1.5em; text-indent: -1.5em; margin-bottom: 0.9em; }
+.figure-caption, figcaption { font-size: 0.75em; color: $secondary; font-style: normal; text-align: center; }
