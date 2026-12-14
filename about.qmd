@@ -22,7 +22,7 @@ A lot of my childhood summers were spent in Montreal, Canada. Spending time in a
 :::: {.columns}
 
 ::: {.column width="38%"}
-![Celebrating the new year at Arthur's seat, Edinburgh](files/images/arthurs_seat.jpg)
+![Celebrating the new year at Arthur's Seat, Edinburgh](files/images/arthurs_seat.jpg)
 :::
 
 ::: {.column width="4%"}
